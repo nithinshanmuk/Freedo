@@ -1,0 +1,85 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.Freedo{
+  font-style: italic;
+  color: rgba(0, 0, 128, 0.793);
+}
+.nav{
+    background-color:black;
+    border-right: 80%;
+}
+.nav a{
+    color:whitesmoke;
+    padding: 0px 10px 10px 10px;
+    text-decoration: none;
+    margin-right: 4%;
+    margin-left:1%;
+    display:inline-block;
+}
+.nav a:hover{
+   background-color: orange;
+    color:aliceblue;
+}
+.s{
+ text-align: right;
+  background-color:rgb(251, 244, 244);
+  color:black;
+ height:40px;
+  width:70px;
+  border:none;
+  margin-left: 200px;
+  border-radius:8px;
+  border-color:red;
+  cursor: pointer;
+  transition:background-color 1s;
+}
+.s:hover{
+  background-color: red;
+  color:white;
+}
+.s:active{
+  opacity: 0.5;
+}
+
+.mydata{
+     display:flex;
+     flex-direction: column;
+     width:500px;
+     margin-left: 30%;
+     /*border :0.7px solid #353434;*/
+     padding:25px;
+     box-shadow: 2px 3px 15px grey;
+}
+
+.images {
+      position: relative;
+      left: 20px; /* Moves the image 20px to the right */
+      top: 10px;  /* Moves the image 10px down */
+    }
+
+
+.myform{
+    display:flex;
+    flex-direction:column;
+}
+.mydata h1{
+text-align: center;
+}
+.myform.input{  
+    padding:10px;
+    margin-top: 1%;
+    margin-bottom: 2%;
+    border-radius: 5px;
+    border:1px solid grey;
+}
+.freedo {
+    vertical-align: middle;
+    color:rgb(40, 34, 34);
+    text-decoration: none;
+    margin-right: 4%;
+    margin-left: 2%;
+}
